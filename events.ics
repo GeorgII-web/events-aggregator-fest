@@ -1825,19 +1825,6 @@ URL:https://www.till-lindemann.com/
 CATEGORIES:industrial,metal
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-10-26-mannheim-till-lindemann-world-tour-2027-mannheim@events-sea
- rch
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20271026
-DTEND;VALUE=DATE:20271027
-SUMMARY:Till Lindemann – World Tour 2027: Mannheim
-DESCRIPTION:Lindemann solo show\, European leg\nTill Lindemann\nHours: n/a
- \nPrice: n/a\nStatus: ok (official)\nhttps://www.till-lindemann.com/
-LOCATION:SAP Arena\, Xaver-Fuhr-Straße 150\, 68163 Mannheim
-URL:https://www.till-lindemann.com/
-CATEGORIES:industrial,metal
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-10-28-oberhausen-till-lindemann-world-tour-2027-oberhausen@events
  -search
 DTSTAMP:20261101T000000Z
